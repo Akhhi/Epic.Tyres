@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c0e12">
   <title>Epic Tyres | Used Tyres in Coimbatore | Ukkadam</title>
   <!-- Meta Description: Google search result description -->
   <meta name="description"
@@ -19,16 +20,21 @@
   <!-- Apple Touch Icon -->
   <link rel="apple-touch-icon" href="/img/EpicTyresIcon.png">
   <!-- Open Graph Data: Facebook, WhatsApp, LinkedIn and other platforms -->
+  <meta property="og:locale" content="en_IN">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Epic Tyres | Used Tyres in Coimbatore">
   <meta property="og:description"
     content="Quality used car, SUV and 4x4 tyres in various brands and sizes. Visit Epic Tyres in Ukkadam, Coimbatore or contact us on WhatsApp.">
   <meta property="og:image" content="https://epictyres.netlify.app/img/og-img.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
   <meta property="og:url" content="https://epictyres.netlify.app/">
   <meta property="og:site_name" content="Epic Tyres">
 
   <!-- X / Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://epictyres.netlify.app/">
   <meta name="twitter:title" content="Epic Tyres | Used Tyres in Coimbatore">
   <meta name="twitter:description"
     content="Quality used car, SUV and 4x4 tyres in various brands and sizes. Visit Epic Tyres in Ukkadam, Coimbatore or contact us on WhatsApp.">
@@ -115,10 +121,12 @@
   {
     "@context": "https://schema.org",
     "@type": "TireShop",
+    "@id": "https://epictyres.netlify.app/#tireshop",
     "name": "Epic Tyres",
     "url": "https://epictyres.netlify.app/",
+    "logo": "https://epictyres.netlify.app/img/EpicTyresIcon.png",
     "image": "https://epictyres.netlify.app/img/storefront.jpg",
-    "description": "Used tyres for cars, SUVs and 4x4 vehicles in Ukkadam, Coimbatore, with stock across many brands and sizes.",
+    "description": "The best Used tyres for cars, SUVs and 4x4 vehicles in Ukkadam, Coimbatore, with stock across many brands and sizes.",
     "telephone": "+91 63744 99613",
     "priceRange": "₹₹",
     "address": {
@@ -133,10 +141,78 @@
       "latitude": 10.9869851,
       "longitude": 76.9619868
     },
+    "areaServed": ["Coimbatore", "Ukkadam", "Tamil Nadu"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "16:00"
+      }
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91 63744 99613",
+      "contactType": "sales",
+      "availableLanguage": ["English", "Tamil"]
+    },
     "sameAs": [
       "https://www.facebook.com/profile.php?id=61591326549420",
       "https://instagram.com/epic.tyres",
       "https://www.youtube.com/@Epic_Tyres"
+    ]
+  }
+  </script>
+  <!-- JSON-LD: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://epictyres.netlify.app/#website",
+    "url": "https://epictyres.netlify.app/",
+    "name": "Epic Tyres",
+    "description": "The Best Used Tyres Shop in Ukkadam, Coimbatore offering inspected car, SUV and 4x4 tyres.",
+    "publisher": { "@id": "https://epictyres.netlify.app/#tireshop" },
+    "inLanguage": ["en", "ta"]
+  }
+  </script>
+
+  <!-- JSON-LD: FAQPage (AEO - Answer Engine Optimization) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Where is Epic Tyres located in Coimbatore?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Epic Tyres is located at New Market, M.M.A. Market, Ukkadam, Coimbatore, Tamil Nadu. Call or WhatsApp +91 63744 99613 for current stock."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What types of used tyres do you sell?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We sell inspected used tyres for hatchbacks, sedans, SUVs, and 4x4 vehicles across brands like MRF, Michelin, Bridgestone, Apollo, Goodyear, and Yokohama."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do Epic Tyres come with a warranty?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many eligible used tyres come with our Lifetime Replacement Warranty covering qualifying manufacturing defects and cases where the tyre does not last for the promised period or performance."
+        }
+      }
     ]
   }
   </script>
@@ -204,7 +280,7 @@
       <!-- Brand Logo -->
       <a href="#" class="flex items-center gap-3 group">
         <div class="w-11 h-11 flex items-center justify-center">
-          <img src="img/EpicTyresIcon.png" alt="epicLogo">
+          <img src="img/EpicTyresIcon.png" alt="Epic Tyres - Used Tyres in Ukkadam, Coimbatore" width="44" height="44">
         </div>
         <div>
           <span class="text-xl font-bold tracking-tight text-white block">Epic <span
@@ -441,62 +517,80 @@
           <!-- Brand Badge 1 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/mrf-logo.png" alt="MRF"> MRF
+            <img class="h-24" src="img/brands/mrf-logo.png" alt="Used MRF car and SUV tyres in Coimbatore - Epic Tyres">
+            MRF
           </div>
           <!-- Brand Badge 2 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/michelin-logo.png" alt="MICHELIN"> MICHELIN
+            <img class="h-24" src="img/brands/michelin-logo.png"
+              alt="Used MICHELIN car and SUV tyres in Coimbatore - Epic Tyres"> MICHELIN
           </div>
           <!-- Brand Badge 3 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/bridgestone-logo.png" alt="BRIDGESTONE"> BRIDGESTONE
+            <img class="h-24" src="img/brands/bridgestone-logo.png"
+              alt="Used BRIDGESTONE car and SUV tyres in Coimbatore - Epic Tyres"> BRIDGESTONE
           </div>
           <!-- Brand Badge 4 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/goodyear-logo.png" alt="GOODYEAR"> GOODYEAR
+            <img class="h-24" src="img/brands/goodyear-logo.png"
+              alt="Used GOODYEAR car and SUV tyres in Coimbatore - Epic Tyres"> GOODYEAR
           </div>
           <!-- Brand Badge 5 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/apollo-logo.png" alt="APOLLO"> APOLLO
+            <img class="h-24" src="img/brands/apollo-logo.png"
+              alt="Used APOLLO car and SUV tyres in Coimbatore - Epic Tyres"> APOLLO
           </div>
           <!-- Brand Badge 6 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/ceat-logo.png" alt="CEAT"> CEAT
+            <img class="h-24" src="img/brands/ceat-logo.png"
+              alt="Used CEAT car and SUV tyres in Coimbatore - Epic Tyres"> CEAT
           </div>
           <!-- Brand Badge 7 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/yokohama-logo.png" alt="YOKOHAMA"> YOKOHAMA
+            <img class="h-24" src="img/brands/yokohama-logo.png"
+              alt="Used YOKOHAMA car and SUV tyres in Coimbatore - Epic Tyres"> YOKOHAMA
           </div>
           <!-- Brand Badge 8 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/continental-logo.png" alt="CONTINENTAL"> CONTINENTAL
+            <img class="h-24" src="img/brands/continental-logo.png"
+              alt="Used CONTINENTAL car and SUV tyres in Coimbatore - Epic Tyres"> CONTINENTAL
           </div>
           <!-- Brand Badge 9 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/pirelli-logo.png" alt="PIRELLI"> PIRELLI
+            <img class="h-24" src="img/brands/pirelli-logo.png"
+              alt="Used PIRELLI car and SUV tyres in Coimbatore - Epic Tyres"> PIRELLI
           </div>
           <!-- Brand Badge 10 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/hankook-logo.png" alt="HANKOOK"> HANKOOK
+            <img class="h-24" src="img/brands/hankook-logo.png"
+              alt="Used HANKOOK car and SUV tyres in Coimbatore - Epic Tyres"> HANKOOK
           </div>
           <!-- Brand Badge 11 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/bkt-logo.png" alt="BKT"> BKT
+            <img class="h-24" src="img/brands/falken-logo.png"
+              alt="Used FALKEN car and SUV tyres in Coimbatore - Epic Tyres"> FALKEN
           </div>
           <!-- Brand Badge 12 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/jk-logo.png" alt="JK TYRE"> JK TYRE
+            <img class="h-24" src="img/brands/bkt-logo.png" alt="Used BKT car and SUV tyres in Coimbatore - Epic Tyres">
+            BKT TYRE
+          </div>
+          <!-- Brand Badge 13 -->
+          <div
+            class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
+            <img class="h-24" src="img/brands/jk-logo.png"
+              alt="Used JK TYRE car and SUV tyres in Coimbatore - Epic Tyres"> JK TYRE
           </div>
 
         </div>
@@ -505,53 +599,83 @@
         <div class="marquee-content inline-flex items-center gap-8 sm:gap-12 animate-marquee shrink-0"
           aria-hidden="true">
 
+          <!-- Brand Badge 1 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/mrf-logo.png" alt="MRF"> MRF
+            <img class="h-24" src="img/brands/mrf-logo.png" alt="Used MRF car and SUV tyres in Coimbatore - Epic Tyres">
+            MRF
           </div>
+          <!-- Brand Badge 2 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/michelin-logo.png" alt="MICHELIN"> MICHELIN
+            <img class="h-24" src="img/brands/michelin-logo.png"
+              alt="Used MICHELIN car and SUV tyres in Coimbatore - Epic Tyres"> MICHELIN
           </div>
+          <!-- Brand Badge 3 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/bridgestone-logo.png" alt="BRIDGESTONE"> BRIDGESTONE
+            <img class="h-24" src="img/brands/bridgestone-logo.png"
+              alt="Used BRIDGESTONE car and SUV tyres in Coimbatore - Epic Tyres"> BRIDGESTONE
           </div>
+          <!-- Brand Badge 4 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/goodyear-logo.png" alt="GOODYEAR"> GOODYEAR
+            <img class="h-24" src="img/brands/goodyear-logo.png"
+              alt="Used GOODYEAR car and SUV tyres in Coimbatore - Epic Tyres"> GOODYEAR
           </div>
+          <!-- Brand Badge 5 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/apollo-logo.png" alt="APOLLO"> APOLLO
+            <img class="h-24" src="img/brands/apollo-logo.png"
+              alt="Used APOLLO car and SUV tyres in Coimbatore - Epic Tyres"> APOLLO
           </div>
+          <!-- Brand Badge 6 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/ceat-logo.png" alt="CEAT"> CEAT
+            <img class="h-24" src="img/brands/ceat-logo.png"
+              alt="Used CEAT car and SUV tyres in Coimbatore - Epic Tyres"> CEAT
           </div>
+          <!-- Brand Badge 7 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/yokohama-logo.png" alt="YOKOHAMA"> YOKOHAMA
+            <img class="h-24" src="img/brands/yokohama-logo.png"
+              alt="Used YOKOHAMA car and SUV tyres in Coimbatore - Epic Tyres"> YOKOHAMA
           </div>
+          <!-- Brand Badge 8 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/continental-logo.png" alt="CONTINENTAL"> CONTINENTAL
+            <img class="h-24" src="img/brands/continental-logo.png"
+              alt="Used CONTINENTAL car and SUV tyres in Coimbatore - Epic Tyres"> CONTINENTAL
           </div>
+          <!-- Brand Badge 9 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/pirelli-logo.png" alt="PIRELLI"> PIRELLI
+            <img class="h-24" src="img/brands/pirelli-logo.png"
+              alt="Used PIRELLI car and SUV tyres in Coimbatore - Epic Tyres"> PIRELLI
           </div>
+          <!-- Brand Badge 10 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/hankook-logo.png" alt="HANKOOK"> HANKOOK
+            <img class="h-24" src="img/brands/hankook-logo.png"
+              alt="Used HANKOOK car and SUV tyres in Coimbatore - Epic Tyres"> HANKOOK
           </div>
+          <!-- Brand Badge 11 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/falken-logo.png" alt="FALKEN"> FALKEN
+            <img class="h-24" src="img/brands/falken-logo.png"
+              alt="Used FALKEN car and SUV tyres in Coimbatore - Epic Tyres"> FALKEN
           </div>
+          <!-- Brand Badge 12 -->
           <div
             class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
-            <img class="h-24" src="img/brands/bkt-logo.png" alt="bkt TYRE"> bkt TYRE
+            <img class="h-24" src="img/brands/bkt-logo.png" alt="Used BKT car and SUV tyres in Coimbatore - Epic Tyres">
+            BKT TYRE
+          </div>
+          <!-- Brand Badge 13 -->
+          <div
+            class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-dark-850 border border-dark-700/80 text-slate-200 font-bold text-xs sm:text-sm hover:border-brand-500/50 hover:text-brand-400 transition-colors cursor-pointer">
+            <img class="h-24" src="img/brands/jk-logo.png"
+              alt="Used JK TYRE car and SUV tyres in Coimbatore - Epic Tyres"> JK TYRE
           </div>
 
         </div>
@@ -1214,7 +1338,8 @@
         <div class="lg:col-span-2 space-y-4">
           <div class="flex items-center gap-3">
             <div class="w-11 h-11 flex items-center justify-center">
-              <img src="img/EpicTyresIcon.png" alt="epicLogo">
+              <img src="img/EpicTyresIcon.png" alt="Epic Tyres - Used Tyres in Ukkadam, Coimbatore" width="44"
+                height="44">
             </div>
             <span class="text-xl font-bold tracking-tight text-white">Epic <span
                 class="text-brand-500">Tyres</span></span>

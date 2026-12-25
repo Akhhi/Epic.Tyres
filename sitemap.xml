@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://epictyres.netlify.app/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://epictyres.netlify.app/img/storefront.jpg</image:loc>
+      <image:title>Epic Tyres Store in Ukkadam, Coimbatore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://epictyres.netlify.app/img/og-img.jpg</image:loc>
+      <image:title>Epic Tyres Used Car, SUV and 4x4 Tyres</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://epictyres.netlify.app/qr.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://epictyres.netlify.app/img/storefront.jpg</image:loc>
+      <image:title>Epic Tyres Store in Ukkadam, Coimbatore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://epictyres.netlify.app/img/og-img.jpg</image:loc>
+      <image:title>Epic Tyres Used Car, SUV and 4x4 Tyres</image:title>
+    </image:image>
+  </url>
+</urlset>
