@@ -1,23 +1,44 @@
 # Epic Tyres
 
-> Used tyre shop in New Market, M.M.A. Market, Ukkadam, Coimbatore, Tamil Nadu, India. Specializes in inspected used tyres for cars, SUVs, and 4x4 vehicles across multiple brands and sizes.
+> Epic Tyres is a used tyre dealership located at New Market, M.M.A. Market, Ukkadam, Coimbatore, Tamil Nadu, India. We specialize in inspected, safety-tested used tyres for hatchbacks, sedans, SUVs, and 4x4 vehicles across major brands, with Lifetime Replacement Warranty support on eligible tyres.
 
-## Business Details
-- **Name:** Epic Tyres
-- **Address:** New Market, M.M.A. Market, Ukkadam, Coimbatore, Tamil Nadu, India
-- **Phone / WhatsApp:** +91 63744 99613
-- **WhatsApp Link:** https://wa.me/916374499613
-- **Hours:** Monday–Saturday 9:00 AM – 9:00 PM; Sunday 9:00 AM – 4:00 PM
-- **Website:** https://epictyres.netlify.app/
-- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Epic+Tyres+Coimbatore&query_place_id=ChIJ8be4zTRZaDoRjjmRrpJ2hjM
+## Business Information
 
-## Products & Services
-- Inspected used tyres for hatchbacks, sedans, compact SUVs, full-size SUVs, luxury saloons, and 4x4 vehicles.
-- Popular sizes: 185/65 R15, 195/65 R15, 205/55 R16, 215/60 R16, 215/60 R17, 225/45 R17, 235/65 R17, 265/65 R17.
-- Brands regularly stocked: MRF, Michelin, Bridgestone, Goodyear, Apollo, CEAT, Yokohama, Continental, Pirelli, Hankook, Falken, BKT, JK Tyre.
-- Lifetime Replacement Warranty available on eligible tyres (covering qualifying manufacturing defects and promised performance/period; exclusions apply for punctures, road hazards, misuse, or fitting damage).
+- **Business Name:** Epic Tyres
+- **Location:** New Market, M.M.A. Market, Ukkadam, Coimbatore, Tamil Nadu, India
+- **Phone / Direct Hotline:** +91 63744 99613
+- **WhatsApp Business:** https://wa.me/916374499613
+- **Opening Hours:** Monday – Saturday: 9:00 AM – 9:00 PM | Sunday: 9:00 AM – 4:00 PM
+- **Google Rating:** 5.0 / 5.0 stars
+- **Languages Spoken:** English, Tamil
+- **Service Area:** Coimbatore, Ukkadam, Tamil Nadu (ask via WhatsApp about delivery options)
 
-## Social Channels
-- **Facebook:** https://www.facebook.com/profile.php?id=61591326549420
-- **Instagram:** https://instagram.com/epic.tyres
-- **YouTube:** https://www.youtube.com/@Epic_Tyres
+## Core Pages
+
+- [Home Page](https://epictyres.netlify.app/): Overview of Epic Tyres, quick WhatsApp stock enquiry form, inspected tyre standards, Lifetime Replacement Warranty terms, popular tyre sizes, location map, and contact details.
+- [Popular Tyre Sizes & Inventory](https://epictyres.netlify.app/#inventory): Filterable list of commonly stocked hatchback, sedan, SUV, and 4x4 tyre sizes.
+- [Why Choose Epic Tyres](https://epictyres.netlify.app/#quality): Details on our inspection process, honest pricing, Lifetime Replacement Warranty, local workshop fitment, and eco-conscious reuse.
+- [Location & Directions](https://epictyres.netlify.app/#location): Embedded Google Map, shop address, operating hours, and direct contact links.
+
+## Products & Brands
+
+- **Vehicle Types Covered:** Hatchbacks, sedans, compact SUVs, mid-size SUVs, full-size SUVs, luxury saloons, and 4x4 / off-road vehicles.
+- **Common Brands Stocked:** MRF, Michelin, Bridgestone, Goodyear, Apollo, CEAT, Yokohama, Continental, Pirelli, Hankook, Falken, BKT, and JK Tyre.
+- **Popular Sizes Regularly Requested:**
+  - 15" Standard / Comfort: `185/65 R15` (Swift, Baleno, Dzire, i20, Amaze), `195/65 R15` (Corolla Altis, Elantra, Vento, Rapid)
+  - 16" Sedan / Compact SUV: `205/55 R16` (Octavia, Jetta, Verna, Civic), `215/60 R16` (Brezza, Venue, Sonet, Urban Cruiser)
+  - 17" SUV / Luxury / 4x4: `215/60 R17` (Creta, Seltos, Hector, Grand Vitara), `225/45 R17` (BMW 3-Series, Audi A3/A4, Mercedes C-Class, Superb), `235/65 R17` (XUV700, Harrier, Safari, Scorpio-N), `265/65 R17` (Fortuner, Endeavour, D-Max, Pajero)
+- **Pricing:** Varies by brand, size, tread depth, condition, and current stock availability. Customers should message on WhatsApp or call +91 63744 99613 for real-time quotes and photos.
+
+## Warranty & Inspection Policy
+
+- **Inspection Process:** Used tyres are inspected for visible tread condition, sidewall integrity, and obvious damage before being offered for sale. Condition and available options are explained clearly to the customer prior to purchase.
+- **Lifetime Replacement Warranty:** Many eligible used tyres come with Lifetime Replacement Warranty support covering qualifying manufacturing defects and cases where the tyre does not last for the period or performance promised at the time of purchase.
+- **Exclusions:** Coverage is not automatic on every tyre. Road hazards, punctures, impact damage, misuse, incorrect inflation, and fitting-related damage may not qualify. Epic Tyres inspects the tyre before approving any claim.
+
+## Official Profiles & Links
+
+- [Google Maps Profile](https://www.google.com/maps/search/?api=1&query=Epic+Tyres+Coimbatore&query_place_id=ChIJ8be4zTRZaDoRjjmRrpJ2hjM): Directions, reviews, and storefront location in Ukkadam, Coimbatore.
+- [Instagram (@epic.tyres)](https://instagram.com/epic.tyres): Stock updates, reels, tyre condition guides, and customer vehicle fits.
+- [YouTube (@Epic_Tyres)](https://www.youtube.com/@Epic_Tyres): Video guides on tyre sizes, DOT manufacture dates, used tyre tips, and stock arrivals.
+- [Facebook Page](https://www.facebook.com/profile.php?id=61591326549420): Weekly stock updates, offers, and community discussions.
