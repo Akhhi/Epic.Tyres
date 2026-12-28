@@ -1,0 +1,24 @@
+{
+  "name": "epic.tyres",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akhhi/Epic.Tyres.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Akhhi/Epic.Tyres/issues"
+  },
+  "homepage": "https://github.com/Akhhi/Epic.Tyres#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
